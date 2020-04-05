@@ -16,4 +16,4 @@ Accessibility related options
 An external data client can be plugged in to enable bookmarks.
 
 ## Share option
-## A template base sharing option
+A template base sharing option
