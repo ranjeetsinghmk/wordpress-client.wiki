@@ -10,7 +10,7 @@
 - Search/Filter by tags/categories/authors option [Not available yet]
 - Featured posts [Not available yet]
 
-### Post details page with TextToSpeach, Bookmarks functions
+### Post details page with TextToSpeach, Bookmarks functions [Link](./Post-details)
 - TextToSpeach: total news is separated into paragraphs and then sentences
 - Font options
 - Bookmarks [Client is responsible for data storage]
