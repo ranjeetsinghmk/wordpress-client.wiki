@@ -20,4 +20,8 @@
 ### Fully customizable theme [Not available yet]
 - Position of several widgets can be made customizable
 
+### Custom monetization [NotDoneYet]
+- Custom banners or ads can be displayed
+- Ads could be in the form of text or video [NotDoneYet]
+
 
